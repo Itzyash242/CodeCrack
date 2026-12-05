@@ -4,6 +4,10 @@ A full-stack learning platform built with **PHP 8** and **MySQL**. Learners can 
 
 Designed and developed by **Rana Yashkumar**.
 
+<img width="2880" height="5710" alt="frontpage-full" src="https://github.com/user-attachments/assets/e746f6e2-da33-4253-bd7a-28defea6b403" />
+
+🌐 *Website Link:* (http://localhost/codecrack/)
+
 ## Features
 
 **For learners**
