@@ -1,0 +1,13 @@
+Options -Indexes
+ErrorDocument 404 /codecrack/404.php
+
+# Do not serve SQL dumps or the readme over HTTP
+<FilesMatch "\.(sql|md)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
